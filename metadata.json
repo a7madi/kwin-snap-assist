@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [{ "Name": "Abdulaziz Alahmadi" }],
+        "Description": "After snapping a window to one side of the screen, suggests other windows to fill the rest (like Windows Snap Assist)",
+        "EnabledByDefault": false,
+        "Icon": "view-split-left-right",
+        "Id": "snap-assist",
+        "License": "GPL-3.0",
+        "Name": "Snap Assist",
+        "Version": "1.0.0",
+        "Website": "https://github.com/a7madi/kwin-snap-assist"
+    },
+    "X-Plasma-API": "declarativescript",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
